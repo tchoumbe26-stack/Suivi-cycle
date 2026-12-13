@@ -1,0 +1,15 @@
+SUIVI DU CYCLE - PROJET ANDROID
+
+Ce dossier contient le projet a ouvrir dans Android Studio (gratuit).
+
+1. Installez Android Studio : https://developer.android.com/studio
+2. Dezippez ce dossier, puis dans Android Studio : File > Open, et choisissez le dossier "suivi-cycle-android".
+3. Attendez la fin de "Gradle sync" (connexion internet necessaire la premiere fois, plusieurs minutes).
+   Si Android Studio propose d'installer le SDK Android 34, acceptez.
+4. Menu : Build > Build Bundle(s) / APK(s) > Build APK(s).
+5. Cliquez sur "locate" dans la notification : le fichier est app/build/outputs/apk/debug/app-debug.apk
+6. Envoyez-le sur le telephone (cable, Drive, WhatsApp), ouvrez-le et autorisez
+   "Installer des applications inconnues" quand Android le demande.
+
+Telephone minimum : Android 10.
+La page de l'application se trouve dans app/src/main/assets/index.html.
